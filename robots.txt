@@ -1,0 +1,8 @@
+# imimchat crawler policy
+# Public multilingual pages and static assets are available for indexing.
+
+User-agent: *
+Allow: /
+
+# The sitemap contains the canonical Chinese and English URLs.
+Sitemap: https://im.cq.je/sitemap.xml
